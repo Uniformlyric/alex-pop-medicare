@@ -1,0 +1,121 @@
+---
+// About.astro - Clean two-column bio section
+---
+
+<section id="about" class="py-20 md:py-28 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid md:grid-cols-2 gap-12 lg:gap-16 items-center">
+            <!-- Photo -->
+            <div class="flex justify-center md:justify-start">
+                <div class="relative">
+                    <!-- Main photo container -->
+                    <div
+                        class="w-72 h-80 md:w-80 md:h-96 rounded-xl overflow-hidden shadow-xl"
+                    >
+                        <img
+                            src="/images/alex-pop.jpg"
+                            alt="Alex Pop - Medicare Insurance Agent"
+                            class="w-full h-full object-cover object-top"
+                        />
+                    </div>
+
+                    <!-- Experience badge -->
+                    <div
+                        class="absolute -bottom-4 -right-4 bg-white rounded-lg shadow-lg px-5 py-3 border border-gray-100"
+                    >
+                        <p class="text-2xl font-bold text-primary">10+</p>
+                        <p class="text-sm text-text-muted">Years Experience</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bio Content -->
+            <div>
+                <p
+                    class="text-secondary font-semibold mb-2 uppercase tracking-wide text-sm"
+                >
+                    About Me
+                </p>
+
+                <h2 class="text-3xl md:text-4xl font-bold text-text mb-2">
+                    Alex Pop
+                </h2>
+                <p class="text-lg text-secondary font-medium mb-6">
+                    Licensed Medicare Insurance Agent
+                </p>
+
+                <div class="space-y-4 text-text-muted leading-relaxed mb-8">
+                    <p>
+                        Hello! I'm Alex, and I've dedicated my career to helping
+                        people like you navigate the often confusing world of
+                        Medicare. With years of experience in the insurance
+                        industry, I understand that choosing the right Medicare
+                        plan can feel overwhelming.
+                    </p>
+                    <p>
+                        That's why I take a different approach. I don't believe
+                        in one-size-fits-all solutions. Instead, I take the time
+                        to understand your unique healthcare needs, your budget,
+                        and your lifestyle. Then, I guide you through your
+                        options, explaining everything in plain English — no
+                        confusing jargon, no pressure.
+                    </p>
+                    <p
+                        class="text-primary font-medium italic border-l-4 border-accent pl-4"
+                    >
+                        "I help people like you understand their options and
+                        find the Medicare coverage that truly fits your life."
+                    </p>
+                </div>
+
+                <!-- Credentials -->
+                <div class="flex flex-wrap gap-4">
+                    <span
+                        class="inline-flex items-center gap-2 bg-gray-50 px-4 py-2 rounded-lg text-sm font-medium text-text"
+                    >
+                        <svg
+                            class="w-4 h-4 text-accent"
+                            fill="currentColor"
+                            viewBox="0 0 20 20"
+                        >
+                            <path
+                                fill-rule="evenodd"
+                                d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                clip-rule="evenodd"></path>
+                        </svg>
+                        State Licensed
+                    </span>
+                    <span
+                        class="inline-flex items-center gap-2 bg-gray-50 px-4 py-2 rounded-lg text-sm font-medium text-text"
+                    >
+                        <svg
+                            class="w-4 h-4 text-accent"
+                            fill="currentColor"
+                            viewBox="0 0 20 20"
+                        >
+                            <path
+                                fill-rule="evenodd"
+                                d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                clip-rule="evenodd"></path>
+                        </svg>
+                        AHIP Certified
+                    </span>
+                    <span
+                        class="inline-flex items-center gap-2 bg-gray-50 px-4 py-2 rounded-lg text-sm font-medium text-text"
+                    >
+                        <svg
+                            class="w-4 h-4 text-amber-500"
+                            fill="currentColor"
+                            viewBox="0 0 20 20"
+                        >
+                            <path
+                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                            ></path>
+                        </svg>
+                        5-Star Rated
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

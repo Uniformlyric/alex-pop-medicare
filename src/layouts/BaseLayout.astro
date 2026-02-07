@@ -1,0 +1,51 @@
+---
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const { 
+  title = "Alex Pop | Medicare Insurance Agent — Free Consultation",
+  description = "Get free, expert Medicare guidance from Alex Pop. Licensed agent helping you navigate Medicare Advantage, Supplement, and Part D plans. No obligation consultations."
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content={description} />
+    <meta name="author" content="Noetic Advisors LLC" />
+    <link rel="canonical" href="https://alexpopmedicare.com" />
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Alex Pop | Medicare Insurance Agent" />
+    <meta property="og:description" content="Expert Medicare guidance — free consultations, no obligation." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/images/og-image.png" />
+    <meta property="og:url" content="https://alexpopmedicare.com" />
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Alex Pop | Medicare Insurance Agent" />
+    <meta name="twitter:description" content="Expert Medicare guidance — free consultations, no obligation." />
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    
+    <!-- Google Fonts - Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    
+    <title>{title}</title>
+  </head>
+  <body class="min-h-screen bg-white">
+    <slot />
+  </body>
+</html>
+
+<style is:global>
+  @import '../styles/global.css';
+</style>

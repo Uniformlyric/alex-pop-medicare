@@ -1,0 +1,25 @@
+---
+// index.astro - Single landing page
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Header from "../components/Header.astro";
+import Hero from "../components/Hero.astro";
+import About from "../components/About.astro";
+import Services from "../components/Services.astro";
+import Testimonials from "../components/Testimonials.astro";
+import VideoContent from "../components/VideoContent.astro";
+import ContactForm from "../components/ContactForm";
+import Footer from "../components/Footer.astro";
+---
+
+<BaseLayout>
+	<Header />
+	<main>
+		<Hero />
+		<About />
+		<Services />
+		<Testimonials />
+		<VideoContent />
+		<ContactForm client:visible />
+	</main>
+	<Footer />
+</BaseLayout>

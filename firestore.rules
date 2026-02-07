@@ -1,0 +1,13 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Medicare leads collection
+    match /medicareLeads/{leadId} {
+      // Anyone can submit a lead (create)
+      allow create: if true;
+      
+      // Only authenticated users can read, update, or delete leads
+      allow read, update, delete: if request.auth != null;
+    }
+  }
+}

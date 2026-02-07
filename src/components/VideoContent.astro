@@ -1,0 +1,64 @@
+---
+// VideoContent.astro - Clean video section
+
+interface Video {
+  title: string;
+  youtubeId: string;
+}
+
+const videos: Video[] = [
+  {
+    title: "Understanding Medicare Basics",
+    youtubeId: "dQw4w9WgXcQ"
+  },
+  {
+    title: "Meet Alex Pop",
+    youtubeId: "dQw4w9WgXcQ"
+  },
+  {
+    title: "Medicare Enrollment Tips",
+    youtubeId: "dQw4w9WgXcQ"
+  }
+];
+---
+
+<section id="videos" class="py-20 md:py-28 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <!-- Section Header -->
+    <div class="text-center mb-12">
+      <p class="text-secondary font-semibold mb-2 uppercase tracking-wide text-sm">Videos</p>
+      <h2 class="text-3xl md:text-4xl font-bold text-text mb-4">
+        Learn About Medicare
+      </h2>
+      <p class="text-text-muted max-w-2xl mx-auto">
+        Watch these videos to better understand your Medicare options
+      </p>
+    </div>
+
+    <!-- Video Grid -->
+    <div class="grid md:grid-cols-3 gap-6">
+      {videos.map((video) => (
+        <div class="group">
+          <!-- Video Container -->
+          <div class="relative aspect-video bg-gray-100 rounded-lg overflow-hidden mb-3">
+            <!-- Placeholder with play button -->
+            <div class="absolute inset-0 bg-gradient-to-br from-primary to-secondary flex items-center justify-center">
+              <button 
+                class="w-16 h-16 bg-white/20 hover:bg-white/30 rounded-full flex items-center justify-center transition-colors"
+                aria-label={`Play ${video.title}`}
+              >
+                <svg class="w-6 h-6 text-white ml-1" fill="currentColor" viewBox="0 0 20 20">
+                  <path d="M6.3 2.841A1.5 1.5 0 004 4.11V15.89a1.5 1.5 0 002.3 1.269l9.344-5.89a1.5 1.5 0 000-2.538L6.3 2.84z" />
+                </svg>
+              </button>
+            </div>
+          </div>
+          
+          <h3 class="font-semibold text-text group-hover:text-primary transition-colors">
+            {video.title}
+          </h3>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
